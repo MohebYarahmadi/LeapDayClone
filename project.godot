@@ -14,6 +14,7 @@ config/name="LeapDayClone"
 run/main_scene="uid://baaraayc26wal"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
+config/tags=PackedStringArray("2d_academy")
 
 [display]
 
